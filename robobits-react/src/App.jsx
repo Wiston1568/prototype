@@ -33,8 +33,21 @@ const TRACKS = [
       led.pulse(CRIMSON);
   } else {
     motors.foward(180);
-    }
-    
-    }
+    } 
+}`,
+  },
+  {
+    id: 'Hardware',
+    badge: '02 // CIRCUITS',
+    title: 'Hardware & Electronics',
+    icon: CircuitBoard,
+    summary: 'Build reliable circuits from breadboars prototypes to solderd densor arrays.',
+
+    topic: [
+'sensors: ultrasonic, IR, tempreature, and IMU',
+'DC motors, servos, H-bridge drivers and PWM',
+'Breadboard wiring, pull-up resistors & power rails',
+'Multimeter continuity & voltage drop checks',
+    ]
+
   }
-]
